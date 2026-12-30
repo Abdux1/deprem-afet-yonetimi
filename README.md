@@ -1,5 +1,7 @@
 # Deprem Bölgelerinde Akıllı Afet Yönetimi
 
+🌍 **Canlı Demo:** [Etkileşimli haritayı aç](https://abdux1.github.io/deprem-afet-yonetimi/)
+
 Bu proje, 2010–2024 yılları arasında Türkiye ve çevresinde meydana gelen, büyüklüğü 4.5 ve üzeri depremleri analiz eder ve harita üzerinde görselleştirir.
 
 ## Özellikler
